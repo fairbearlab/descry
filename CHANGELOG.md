@@ -8,6 +8,16 @@ Pre-1.0, the minor version carries breaking changes.
 
 ## [Unreleased]
 
+### Fixed
+
+- **Go toolchain: `go.mod` now requires go 1.26.12 (was 1.26.11).** go1.26.12
+  carries the `net/http` fixes for GO-2026-7049 (CVE-2026-97053, HTTPS-proxy
+  HTTP/2 connections pooled under the target's authority), GO-2026-7051
+  (CVE-2026-97044, excessive CPU in IDNA processing) and GO-2026-7052
+  (CVE-2026-97047, excessive CPU in `ReverseProxy` forwarding many trailers),
+  which `govulncheck` reports as reachable from the HTTP check. `.tool-versions`
+  and `tools/go.mod` move with it.
+
 ## [0.6.1] — 2026-11-10
 
 ### Fixed
