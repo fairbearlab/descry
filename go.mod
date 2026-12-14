@@ -1,6 +1,6 @@
 module github.com/fairbearlab/descry
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/cloudevents/sdk-go/v2 v2.16.2
